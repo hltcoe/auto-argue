@@ -1,0 +1,206 @@
+{
+  "query_id": "300",
+  "query_text": "",
+  "test_collection": "zho_2024",
+  "hash": 1111,
+  "items": [
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:How many years has it been since Japan had the same high suicide rate as it did during the COVID 19 pandemic?",
+      "question_text": "How many years has it been since Japan had the same high suicide rate as it did during the COVID 19 pandemic?",
+      "matched_answer": [
+        "More than 10",
+        "a decade"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:How many Japanese died in 2020 as a result of suicide?",
+      "question_text": "How many Japanese died in 2020 as a result of suicide?",
+      "matched_answer": [
+        "20,919",
+        "20291",
+        "21000",
+        "21077",
+        "21081"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:How much did the suicide rate in Japan increase in 2020 relative to 2019?",
+      "question_text": "How much did the suicide rate in Japan increase in 2020 relative to 2019?",
+      "matched_answer": [
+        "3.7%",
+        "3.2%",
+        "About 4.46%"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:For which gender is suicide more common in Japan?",
+      "question_text": "For which gender is suicide more common in Japan?",
+      "matched_answer": [
+        "Men",
+        "Women"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:Which gender contributed most to the increase in the suicide rate in Japan in 2020?",
+      "question_text": "Which gender contributed most to the increase in the suicide rate in Japan in 2020?",
+      "matched_answer": [
+        "Women"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:Which population group, apart from women, contributed most to the increase in the suicide rate in Japan in 2020?",
+      "question_text": "Which population group, apart from women, contributed most to the increase in the suicide rate in Japan in 2020?",
+      "matched_answer": [
+        "Children"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:How much did the suicide rate of Japanese women increase in 2020 relative to 2019?",
+      "question_text": "How much did the suicide rate of Japanese women increase in 2020 relative to 2019?",
+      "matched_answer": [
+        "Approximately 83%",
+        "15%",
+        "18.81%",
+        "About 112%"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:What was the increase in the suicide rate among Japanese women in their 20s in 2020 relative to 2019?",
+      "question_text": "What was the increase in the suicide rate among Japanese women in their 20s in 2020 relative to 2019?",
+      "matched_answer": [
+        "17%",
+        "15%"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:What was the increase in the suicide rate among Japanese women 19 and younger in 2020 relative to 2019?",
+      "question_text": "What was the increase in the suicide rate among Japanese women 19 and younger in 2020 relative to 2019?",
+      "matched_answer": [
+        "14%"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:What was the increase in the suicide rate among Japanese elementary and high school students in 2020 compared to 2019?",
+      "question_text": "What was the increase in the suicide rate among Japanese elementary and high school students in 2020 compared to 2019?",
+      "matched_answer": [
+        "30%",
+        "0.14%",
+        "16.7",
+        "16.7%",
+        "25%",
+        "41.3%",
+        "73%"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:How did the COVID 19 pandemic affect the Japanese population’s mental health?",
+      "question_text": "How did the COVID 19 pandemic affect the Japanese population’s mental health?",
+      "matched_answer": [
+        "negatively"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:What were some general problems that the pandemic caused?",
+      "question_text": "What were some general problems that the pandemic caused?",
+      "matched_answer": [
+        "Economic difficulties",
+        "Family difficulties"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:What effects of the pandemic led to the increased rate of suicide in Japan in 2020?",
+      "question_text": "What effects of the pandemic led to the increased rate of suicide in Japan in 2020?",
+      "matched_answer": [
+        "Unemployment",
+        "social isolation",
+        "worry about the future",
+        "Domestic violence",
+        "Financial problems",
+        "Spread of the disease"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:How did feelings of guilt affect the suicide rate in Japan in 2020?",
+      "question_text": "How did feelings of guilt affect the suicide rate in Japan in 2020?",
+      "matched_answer": [
+        "increased suicide rate"
+      ]
+    },
+    {
+      "query_id": "300",
+      "info": {
+        "annotator": "revised"
+      },
+      "question_id": "300:What causes a psychotic crisis that may lead to suicide?",
+      "question_text": "What causes a psychotic crisis that may lead to suicide?",
+      "matched_answer": [
+        "Fear of poverty",
+        "social isolation",
+        "widespread unemployment",
+        "Domestic violence",
+        "Economic ",
+        "Economic recession",
+        "Financial problems",
+        "Health factors",
+        "Pressure at work",
+        "Unemployment"
+      ]
+    }
+  ]
+}

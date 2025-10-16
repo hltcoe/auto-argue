@@ -1,0 +1,22 @@
+{
+    "How many years has it been since Japan had the same high suicide rate as it did during the COVID 19 pandemic?": [
+        "OR",
+        {
+            "More than 10": [
+            ],
+            "a decade": [
+            ]
+        }
+    ],
+    "What were some general problems that the pandemic caused?": [
+        "AND",
+        {
+            "Economic difficulties": [
+            ],
+            "Family difficulties": [
+            ],
+            "Travel restrictions": [
+            ]
+        }
+    ]
+}

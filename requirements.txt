@@ -1,0 +1,20 @@
+langchain>=0.1.0
+langchain-anthropic>=0.1.1
+langchain-community>=0.0.13
+langchain-huggingface>=0.1.2
+langchain-openai>=0.0.2
+langchain-together>=0.0.1
+numpy>=1.24.0
+pandas>=2.0.0
+pydantic>=2.11.5
+pytest>=7.4.0
+pytest-asyncio>=1.0.0
+pytest-cov>=4.1.0
+python-dotenv>=1.0.0
+rag_run_validator @ git+https://github.com/hltcoe/rag-run-validator.git@v0.1
+sentencepiece>=0.2.0
+together>=0.2.8
+torch>=2.8.0
+tqdm>=4.66.1
+transformers>=4.46.0
+typing-extensions>=4.5.0

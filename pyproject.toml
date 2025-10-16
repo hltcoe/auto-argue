@@ -1,0 +1,209 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-argue"
+version = "0.1.0"
+description = "LLM-based implementation of the ARGUE framework for report generation evaluation"
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "MIT"}
+authors = [
+    {name = "William Walden"},
+    {name = "Marc Mason"},
+    {name = "Orion Weller"},
+    {name = "Laura Dietz"},
+    {name = "John Conroy"},
+    {name = "Neil Molino"},
+    {name = "Hannah Recknor"},
+    {name = "Bryan Li"},
+    {name = "Gabrielle Kaili-May Liu"},
+    {name = "Yu Hou"},
+    {name = "Dawn Lawrie"},
+    {name = "James Mayfield"},
+    {name = "Eugene Yang"},
+]
+maintainers = [
+    {name = "William Walden"},
+]
+keywords = [
+    "nlp",
+    "evaluation",
+    "report-generation",
+    "information-retrieval",
+    "citation-analysis",
+    "argue",
+    "llm",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+dependencies = [
+    "langchain>=0.1.0",
+    "langchain-anthropic>=0.1.1",
+    "langchain-community>=0.0.13",
+    "langchain-huggingface>=0.1.2",
+    "langchain-openai>=0.0.2",
+    "langchain-together>=0.0.1",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "pydantic>=2.11.5",
+    "python-dotenv>=1.0.0",
+    "rag_run_validator @ git+https://github.com/hltcoe/rag-run-validator.git@v0.1",
+    "sentencepiece>=0.2.0",
+    "together>=0.2.8",
+    "torch>=2.8.0",
+    "tqdm>=4.66.1",
+    "transformers>=4.46.0",
+    "typing-extensions>=4.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=1.0.0",
+    "pytest-cov>=4.1.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+    "mypy>=1.0.0",
+    "isort>=5.12.0",
+]
+
+test = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=1.0.0",
+    "pytest-cov>=4.1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/hltcoe/auto-argue"
+Repository = "https://github.com/hltcoe/auto-argue"
+Documentation = "https://github.com/hltcoe/auto-argue#readme"
+"Bug Tracker" = "https://github.com/hltcoe/auto-argue/issues"
+"Paper (Auto-ARGUE)" = "https://arxiv.org/abs/2509.26184"
+"Paper (ARGUE Framework)" = "https://arxiv.org/abs/2405.00982"
+
+[project.scripts]
+auto-argue = "auto_argue.eval:main"
+
+[tool.setuptools]
+packages = ["auto_argue", "auto_argue.prompts", "auto_argue.validation"]
+
+[tool.setuptools.package-data]
+auto_argue = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = [
+    "--verbose",
+    "--strict-markers",
+    "--tb=short",
+]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+    "integration: marks tests as integration tests",
+]
+asyncio_mode = "auto"
+
+[tool.coverage.run]
+source = ["auto_argue"]
+omit = [
+    "*/tests/*",
+    "*/test_*.py",
+    "*/__pycache__/*",
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if __name__ == .__main__.:",
+    "if TYPE_CHECKING:",
+    "class .*\\bProtocol\\):",
+    "@(abc\\.)?abstractmethod",
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py310", "py311", "py312"]
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 88
+multi_line_output = 3
+include_trailing_comma = true
+force_grid_wrap = 0
+use_parentheses = true
+ensure_newline_before_comments = true
+
+[tool.mypy]
+python_version = "3.13"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+disallow_incomplete_defs = false
+check_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+warn_no_return = true
+strict_equality = true
+
+[[tool.mypy.overrides]]
+module = [
+    "transformers.*",
+    "langchain.*",
+    "langchain_openai.*",
+    "langchain_anthropic.*",
+    "langchain_together.*",
+    "langchain_huggingface.*",
+    "langchain_community.*",
+    "langchain_core.*",
+    "langsmith.*",
+    "rag_run_validator.*",
+]
+ignore_missing_imports = true
+
+[tool.flake8]
+max-line-length = 88
+extend-ignore = ["E203", "E266", "E501", "W503"]
+exclude = [
+    ".git",
+    "__pycache__",
+    "build",
+    "dist",
+    ".eggs",
+    "*.egg-info",
+]
+max-complexity = 10

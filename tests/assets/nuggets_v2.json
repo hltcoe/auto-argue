@@ -1,0 +1,473 @@
+{
+    "When was Machu Picchu built?": [
+        "OR",
+        {
+            "15th Century": [
+                "03b53809-fbee-46aa-b036-8934a2b1f556",
+                "0e589240-39b6-49ca-b82f-84f7c55d21f5",
+                "17770e9d-4865-48e5-9140-ffe85401c9d6",
+                "1a394bf8-d7f1-4067-abef-25842f06b13c",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "24d9e7aa-d6a9-4c7c-b525-ab5fddc87736",
+                "31e2247f-9a60-4b6a-bdeb-9b18fbd0f512",
+                "4aea5477-8600-410d-a128-721ec875e42f",
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "b0fb00b5-049a-45e8-b80f-585df5538922",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689",
+                "cd1ff2b3-aa54-4a9f-83ed-e7912298ecdb",
+                "d19015dc-edd2-46c4-ae2d-1730ae674f1e",
+                "d6fc8ac5-1e4b-4088-9182-af8857acf2c6",
+                "da3e8b31-25b6-40b5-a1b9-64ddaaf3d918",
+                "f1deb0ff-8db7-439e-aae4-e4386cb310e4",
+                "ff8f00e7-1af6-489e-bfdc-af45752215be"
+            ],
+            "1440": [
+                "17770e9d-4865-48e5-9140-ffe85401c9d6",
+                "222181a6-b2a9-433e-bd37-61827825aa65",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689"
+            ],
+            "1400s": [
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "d50a0f83-7fc3-46ec-b1e5-49ca7cc13726"
+            ],
+            "in 1450": [
+                "7b841af8-10c3-4eed-9ae4-e3ced624b7a6"
+            ],
+            "around 1440": [
+                "f1deb0ff-8db7-439e-aae4-e4386cb310e4"
+            ]
+        }
+    ],
+    "Where is Machu Picchu located?": [
+        "OR",
+        {
+            "The Andes mountains in Peru": [
+                "0e589240-39b6-49ca-b82f-84f7c55d21f5",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "235379e3-a1cd-4c54-b457-f01b1a58e2bc",
+                "31e2247f-9a60-4b6a-bdeb-9b18fbd0f512",
+                "38a381f6-6f0a-4be4-92fb-d77231d650b8",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "b0fb00b5-049a-45e8-b80f-585df5538922",
+                "cd1ff2b3-aa54-4a9f-83ed-e7912298ecdb",
+                "d19015dc-edd2-46c4-ae2d-1730ae674f1e",
+                "d971e990-e5cf-4c18-88a1-884190b06aad",
+                "f1deb0ff-8db7-439e-aae4-e4386cb310e4",
+                "f60d0d1d-c1f6-4983-ba2d-fb1d716c0d52",
+                "ff38906d-3ae8-4d68-8735-031423c74c51",
+                "ff8f00e7-1af6-489e-bfdc-af45752215be"
+            ],
+            "Above the Urubamba river valley": [
+                "0e589240-39b6-49ca-b82f-84f7c55d21f5",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "222181a6-b2a9-433e-bd37-61827825aa65",
+                "3be0a2c1-3838-4258-be88-26c6b61b61dd",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689"
+            ],
+            "in Peru": [
+                "17770e9d-4865-48e5-9140-ffe85401c9d6",
+                "1a394bf8-d7f1-4067-abef-25842f06b13c",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "222181a6-b2a9-433e-bd37-61827825aa65",
+                "24d9e7aa-d6a9-4c7c-b525-ab5fddc87736",
+                "3be0a2c1-3838-4258-be88-26c6b61b61dd",
+                "51b3d6da-4a3e-4e11-9cd9-16d11c7df47c",
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "8322624c-4455-4ee5-91aa-5649a3c69150",
+                "8a93ca15-a2f3-4600-97f7-57d885bf739b",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "b51270c9-557e-4ea2-9122-157bb56f8f67",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689",
+                "e52b4c24-3bcf-4f9a-9723-23e6ee6614dc"
+            ],
+            "6 kilometers from Aguas Calientes": [
+                "17770e9d-4865-48e5-9140-ffe85401c9d6",
+                "222181a6-b2a9-433e-bd37-61827825aa65",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689"
+            ],
+            "on top of a mountain ridge": [
+                "17770e9d-4865-48e5-9140-ffe85401c9d6",
+                "1a394bf8-d7f1-4067-abef-25842f06b13c",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "222181a6-b2a9-433e-bd37-61827825aa65",
+                "2d46f479-f21d-4822-89f2-fce0d8cbd07d",
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689"
+            ],
+            "in the province of Cusco": [
+                "1a394bf8-d7f1-4067-abef-25842f06b13c",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21"
+            ],
+            "not far from Aguas Calientes": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "3be0a2c1-3838-4258-be88-26c6b61b61dd",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "b51270c9-557e-4ea2-9122-157bb56f8f67",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689",
+                "f376cf74-3c7d-4c0b-8c02-6b312c4ee389"
+            ],
+            "100 kilometers from the city of Cusco": [
+                "4aea5477-8600-410d-a128-721ec875e42f"
+            ],
+            "About 100 kilometers from Cusco, the capital of the ancient Inca Empire": [
+                "03b53809-fbee-46aa-b036-8934a2b1f556"
+            ]
+        }
+    ],
+    "How high is the mountain ridge on which Machu Picchu sits?": [
+        "OR",
+        {
+            "At an altitude of 7972 feet": [],
+            "At an altitude of 2450 meters": [
+                "0a5e807a-f77a-46a1-a1c5-87d442739bbf",
+                "17770e9d-4865-48e5-9140-ffe85401c9d6",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "222181a6-b2a9-433e-bd37-61827825aa65",
+                "3be0a2c1-3838-4258-be88-26c6b61b61dd",
+                "4aea5477-8600-410d-a128-721ec875e42f",
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689"
+            ],
+            "At an altitude of 2400 meters": [
+                "1a394bf8-d7f1-4067-abef-25842f06b13c",
+                "b51270c9-557e-4ea2-9122-157bb56f8f67"
+            ],
+            "At an altitude of 2430 meters": [
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5"
+            ],
+            "At an altitude of 2800 meters": [
+                "e52b4c24-3bcf-4f9a-9723-23e6ee6614dc"
+            ],
+            "2430 meters above the sea level": [
+                "31e2247f-9a60-4b6a-bdeb-9b18fbd0f512",
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "b0fb00b5-049a-45e8-b80f-585df5538922",
+                "becdd87e-3d63-4d28-8e86-1bcd535436da",
+                "d50a0f83-7fc3-46ec-b1e5-49ca7cc13726",
+                "d971e990-e5cf-4c18-88a1-884190b06aad",
+                "f1deb0ff-8db7-439e-aae4-e4386cb310e4",
+                "f60d0d1d-c1f6-4983-ba2d-fb1d716c0d52",
+                "ff38906d-3ae8-4d68-8735-031423c74c51"
+            ]
+        }
+    ],
+    "What make Machu Picchu one of the world's most visited sites?": [
+        "AND",
+        {
+            "Numerous unsolved mysteries surrounding it": [
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838",
+                "8a93ca15-a2f3-4600-97f7-57d885bf739b",
+                "b0fb00b5-049a-45e8-b80f-585df5538922",
+                "becdd87e-3d63-4d28-8e86-1bcd535436da",
+                "e52b4c24-3bcf-4f9a-9723-23e6ee6614dc",
+                "ff38906d-3ae8-4d68-8735-031423c74c51"
+            ],
+            "Breathtaking rugged beauty": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "3be0a2c1-3838-4258-be88-26c6b61b61dd",
+                "4aea5477-8600-410d-a128-721ec875e42f",
+                "8322624c-4455-4ee5-91aa-5649a3c69150",
+                "8a93ca15-a2f3-4600-97f7-57d885bf739b",
+                "b51270c9-557e-4ea2-9122-157bb56f8f67",
+                "becdd87e-3d63-4d28-8e86-1bcd535436da",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "e52b4c24-3bcf-4f9a-9723-23e6ee6614dc"
+            ],
+            "Unique Incan cultural legacy": [
+                "3582c1b0-ef5a-4872-b395-2c2a705b1a6d",
+                "b0fb00b5-049a-45e8-b80f-585df5538922",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "ddf0723e-35fd-4df6-a9a3-7d12521910f1"
+            ],
+            "architectural marvels": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "2d46f479-f21d-4822-89f2-fce0d8cbd07d",
+                "4aea5477-8600-410d-a128-721ec875e42f",
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a"
+            ],
+            "the way it was built": [
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "ff38906d-3ae8-4d68-8735-031423c74c51"
+            ]
+        }
+    ],
+    "What geological feature facilitated the construction of Machu Picchu based on the latest study conducted by Rualdo Menegat?": [
+        "OR",
+        {
+            "Fault lines beneath the site": [
+                "0a5e807a-f77a-46a1-a1c5-87d442739bbf",
+                "2d46f479-f21d-4822-89f2-fce0d8cbd07d",
+                "31e2247f-9a60-4b6a-bdeb-9b18fbd0f512",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a"
+            ]
+        }
+    ],
+    "How did the fault lines beneath the site of Machu Picchu facilitated stone construction?": [
+        "AND",
+        {
+            "breaking gigantic granite stones into manageable pieces": [
+                "31e2247f-9a60-4b6a-bdeb-9b18fbd0f512",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a"
+            ],
+            "By providing ample manageable building materials": [
+                "31e2247f-9a60-4b6a-bdeb-9b18fbd0f512",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a"
+            ],
+            "providing a natural source of water": [
+                "0a5e807a-f77a-46a1-a1c5-87d442739bbf",
+                "2d46f479-f21d-4822-89f2-fce0d8cbd07d",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a"
+            ],
+            "served as a drainage system": [
+                "2d46f479-f21d-4822-89f2-fce0d8cbd07d",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a"
+            ]
+        }
+    ],
+    "What are the leading hypotheses or speculations about Machu Picchu's functional roles during the Inca Empire's reign?": [
+        "AND",
+        {
+            "A sacred religious site": [
+                "0a5e807a-f77a-46a1-a1c5-87d442739bbf",
+                "17770e9d-4865-48e5-9140-ffe85401c9d6",
+                "1a394bf8-d7f1-4067-abef-25842f06b13c",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "222181a6-b2a9-433e-bd37-61827825aa65",
+                "2d46f479-f21d-4822-89f2-fce0d8cbd07d",
+                "51b3d6da-4a3e-4e11-9cd9-16d11c7df47c",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "7b841af8-10c3-4eed-9ae4-e3ced624b7a6",
+                "8a93ca15-a2f3-4600-97f7-57d885bf739b",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "b0fb00b5-049a-45e8-b80f-585df5538922",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689"
+            ],
+            "A royal retreat": [
+                "1a394bf8-d7f1-4067-abef-25842f06b13c",
+                "222181a6-b2a9-433e-bd37-61827825aa65",
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "7b841af8-10c3-4eed-9ae4-e3ced624b7a6",
+                "8a93ca15-a2f3-4600-97f7-57d885bf739b",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689"
+            ],
+            "An observatory": [
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5"
+            ]
+        }
+    ],
+    "What are the popular architectural marvels that highlight Machu Picchu's astronomical and religious significance?": [
+        "AND",
+        {
+            "The Temple of the Sun": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "3be0a2c1-3838-4258-be88-26c6b61b61dd",
+                "4aea5477-8600-410d-a128-721ec875e42f",
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838",
+                "7b841af8-10c3-4eed-9ae4-e3ced624b7a6",
+                "b0fb00b5-049a-45e8-b80f-585df5538922",
+                "cd1ff2b3-aa54-4a9f-83ed-e7912298ecdb",
+                "d50a0f83-7fc3-46ec-b1e5-49ca7cc13726",
+                "f1deb0ff-8db7-439e-aae4-e4386cb310e4",
+                "fd6aaf17-d036-4d3a-81d6-123f1b4f2237",
+                "ff8f00e7-1af6-489e-bfdc-af45752215be"
+            ],
+            "Intihuatana stone": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "3be0a2c1-3838-4258-be88-26c6b61b61dd",
+                "7b841af8-10c3-4eed-9ae4-e3ced624b7a6",
+                "8a93ca15-a2f3-4600-97f7-57d885bf739b",
+                "b0fb00b5-049a-45e8-b80f-585df5538922",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "cd1ff2b3-aa54-4a9f-83ed-e7912298ecdb",
+                "d50a0f83-7fc3-46ec-b1e5-49ca7cc13726",
+                "f1deb0ff-8db7-439e-aae4-e4386cb310e4",
+                "fd6aaf17-d036-4d3a-81d6-123f1b4f2237"
+            ],
+            "The Temple of the Three Windows": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "7b841af8-10c3-4eed-9ae4-e3ced624b7a6",
+                "8a93ca15-a2f3-4600-97f7-57d885bf739b",
+                "b0fb00b5-049a-45e8-b80f-585df5538922"
+            ],
+            "unusual astronomy structures": [
+                "0e589240-39b6-49ca-b82f-84f7c55d21f5",
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838",
+                "ff8f00e7-1af6-489e-bfdc-af45752215be"
+            ],
+            "the observatory": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21"
+            ],
+            "Chakana cross": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838"
+            ],
+            "The Temple of the Condor": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21"
+            ],
+            "The Acllahuasi (House of the Virgins of the Sun)": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21"
+            ],
+            "Funerary Rock": [
+                "3be0a2c1-3838-4258-be88-26c6b61b61dd"
+            ],
+            "Temple of the Condor": [
+                "cd1ff2b3-aa54-4a9f-83ed-e7912298ecdb",
+                "d50a0f83-7fc3-46ec-b1e5-49ca7cc13726",
+                "f1deb0ff-8db7-439e-aae4-e4386cb310e4",
+                "fd6aaf17-d036-4d3a-81d6-123f1b4f2237"
+            ]
+        }
+    ],
+    "What are the most remarkable aspects of the construction structure of Machu Picchu?": [
+        "AND",
+        {
+            "Its stonework featuring mortarless masonry": [
+                "0e589240-39b6-49ca-b82f-84f7c55d21f5",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "3be0a2c1-3838-4258-be88-26c6b61b61dd",
+                "4aea5477-8600-410d-a128-721ec875e42f",
+                "575e4e3e-514c-4271-9ede-ce81bfe4f958",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689",
+                "e52b4c24-3bcf-4f9a-9723-23e6ee6614dc",
+                "ff8f00e7-1af6-489e-bfdc-af45752215be"
+            ],
+            "The precision with which the stones were cut and fit together seamlessly": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "31e2247f-9a60-4b6a-bdeb-9b18fbd0f512",
+                "4aea5477-8600-410d-a128-721ec875e42f",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "701ebb4b-4031-4f9c-ab3f-292c65179525",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a",
+                "8a93ca15-a2f3-4600-97f7-57d885bf739b",
+                "b3be02fb-4926-43a2-b4d7-179e74b424fb",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689",
+                "e52b4c24-3bcf-4f9a-9723-23e6ee6614dc"
+            ],
+            "A complex water drainage system": [
+                "0a5e807a-f77a-46a1-a1c5-87d442739bbf",
+                "2d46f479-f21d-4822-89f2-fce0d8cbd07d",
+                "65a6e135-7b28-4632-8dcd-7dd2e8cae838",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a"
+            ],
+            "Using L-shaped blocks for corners": [
+                "0084f08e-3bb2-4005-8e47-a8c810344d31"
+            ],
+            "The height protecting it from avalanches and landslides": [
+                "0a5e807a-f77a-46a1-a1c5-87d442739bbf",
+                "2d46f479-f21d-4822-89f2-fce0d8cbd07d",
+                "81c055db-df8f-43fa-8296-3c1b93e79b2a"
+            ],
+            "stone blocks move during earthquakes pro": [
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "4aea5477-8600-410d-a128-721ec875e42f"
+            ],
+            "using stone blocks weighing 30 to 100 tons": [
+                "4aea5477-8600-410d-a128-721ec875e42f"
+            ],
+            "Incan polygonal masonry": [
+                "575e4e3e-514c-4271-9ede-ce81bfe4f958",
+                "b3be02fb-4926-43a2-b4d7-179e74b424fb"
+            ],
+            "The height protecting it from invasions": [
+                "667c2508-0d33-4cb4-89fb-03d348047b3b"
+            ],
+            "various [regional] styles of masonry": [
+                "da3e8b31-25b6-40b5-a1b9-64ddaaf3d918"
+            ],
+            "various stone block colors": [
+                "e870fe3b-ddb2-4045-9c29-752e982e2b6a"
+            ],
+            "possible use of tongue-and-groove joinery": [
+                "e870fe3b-ddb2-4045-9c29-752e982e2b6a"
+            ]
+        }
+    ],
+    "What is the historical significance of Machu Picchu?": [
+        "OR",
+        {
+            "It showcases the culture and architecture of the Inca Empire at its height": [
+                "24d9e7aa-d6a9-4c7c-b525-ab5fddc87736",
+                "667c2508-0d33-4cb4-89fb-03d348047b3b",
+                "7b841af8-10c3-4eed-9ae4-e3ced624b7a6",
+                "8322624c-4455-4ee5-91aa-5649a3c69150",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "cc0629c5-092b-4fa6-9dcc-930a1ebf619d"
+            ],
+            "The most enduring legend of the Inca Empire": [
+                "6dc5d82f-2de1-420f-ba00-d33fcd88c67e",
+                "eb6160c8-671e-4aac-aa8e-9c5249ea5b2f"
+            ],
+            "The most famous symbol of the Inca Empire": [
+                "d971e990-e5cf-4c18-88a1-884190b06aad"
+            ],
+            "The most representative historical and cultural heritage": [
+                "d50a0f83-7fc3-46ec-b1e5-49ca7cc13726"
+            ]
+        }
+    ],
+    "What modern recognition has Machu Picchu received?": [
+        "OR",
+        {
+            "One of the New Seven Wonders of the World": [
+                "0a5e807a-f77a-46a1-a1c5-87d442739bbf",
+                "17770e9d-4865-48e5-9140-ffe85401c9d6",
+                "1c7b3ea0-96a9-4acc-9ca7-6ba7fd609d21",
+                "222181a6-b2a9-433e-bd37-61827825aa65",
+                "4aea5477-8600-410d-a128-721ec875e42f",
+                "7b841af8-10c3-4eed-9ae4-e3ced624b7a6",
+                "8d4b9e04-158e-41f5-aaf4-c76af11def2b",
+                "b51270c9-557e-4ea2-9122-157bb56f8f67",
+                "becdd87e-3d63-4d28-8e86-1bcd535436da",
+                "c92352e0-9389-4b90-8543-cd49d34a7fc5",
+                "cb886402-bb18-42cc-a189-cc2d59cb3689",
+                "fd6aaf17-d036-4d3a-81d6-123f1b4f2237",
+                "ff38906d-3ae8-4d68-8735-031423c74c51"
+            ],
+            "Listed as a UNESCO World Heritage Site": [
+                "03b53809-fbee-46aa-b036-8934a2b1f556",
+                "235379e3-a1cd-4c54-b457-f01b1a58e2bc",
+                "39f849ea-b9bf-4d6d-9718-2996e0ff80eb",
+                "57b0d952-f8e5-4a76-a2d6-c4215845eb0b",
+                "6dc5d82f-2de1-420f-ba00-d33fcd88c67e",
+                "9d9c274d-7bc6-4f22-b227-ff9e4e497cae",
+                "cd1ff2b3-aa54-4a9f-83ed-e7912298ecdb",
+                "d19015dc-edd2-46c4-ae2d-1730ae674f1e",
+                "d6fc8ac5-1e4b-4088-9182-af8857acf2c6",
+                "ddf0723e-35fd-4df6-a9a3-7d12521910f1",
+                "eb6160c8-671e-4aac-aa8e-9c5249ea5b2f"
+            ]
+        }
+    ]
+}
