@@ -22,7 +22,7 @@ async def evaluate():
         *[
             evaluate_report(
                 r,
-                Path("assets/sample-inputs/sample_nuggets_388.json"),
+                Path("assets/sample-inputs/sample_nuggets_388.v3.json"),
                 collection_ids,
                 collection_dir,
                 provider=ModelProvider.TOGETHER,

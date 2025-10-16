@@ -157,7 +157,7 @@ Nuggets for the NeuCLIR 2024 topics are included in `assets/neuclir-nuggets/`
 By default, the document lookup defaults to the path given by `DOC_LOOKUP`. If you want to override this default with some other collection, you can pass a path to that collection via the `--collection-dir` (`-C`) option to `eval.py`.
 
 ### Mini Collection for Testing
-Since the NeuCLIR collections are large, a mini collection can be helpful to have for quick testing to ensure basic functionality of small changes during development. We provide such a collection (with only a handful of Russian documents) in `assets/sample-inputs/sample-docs-lookup/` in this repository, which can be provided as the argument to `--collection-dir` when evaluating on the sample report (`assets/sample-inputs/sample_report.jsonl`). The documents in this collection include all of the ones cited by `assets/sample-inputs/sample_report.jsonl` and all those associated with the nuggets in `assets/sample-inputs/sample_nuggets_388.json`. Thus, these are the corresponding report and nuggets files you should use for testing on this mini collection.
+Since the NeuCLIR collections are large, a mini collection can be helpful to have for quick testing to ensure basic functionality of small changes during development. We provide such a collection (with only a handful of Russian documents) in `assets/sample-inputs/sample-docs-lookup/` in this repository, which can be provided as the argument to `--collection-dir` when evaluating on the sample report (`assets/sample-inputs/sample_report.jsonl`). The documents in this collection include all of the ones cited by `assets/sample-inputs/sample_report.jsonl` and all those associated with the nuggets in `assets/sample-inputs/sample_nuggets_388.v3.json`. Thus, these are the corresponding report and nuggets files you should use for testing on this mini collection.
 
 ### Document Loading and Memory Usage
 
@@ -178,7 +178,7 @@ Before proceeding, please make sure you have chosen a model provider (e.g. `toge
 Once you have done this, you can run `auto_argue/eval.py`, which will produce judgments on a sample report (`annotate`) and then score those judgments (`score`). An example invocation is shown below, using Anthropic as the model provider and running evaluation on the sample report:
 
 ```bash
-python -m auto_argue.eval assets/sample-inputs/sample_report.jsonl assets/sample-inputs/sample_nuggets_388.json results/sample -p together -a annotate score --verbose --validate-judgments
+python -m auto_argue.eval assets/sample-inputs/sample_report.jsonl assets/sample-inputs/sample_nuggets_388.v3.json results/sample -p together -a annotate score --verbose --validate-judgments
 ```
 
 This will output the judgments to a file `sample.judgments.jsonl` and the corresponding scores to a file `sample.scores.tsv` &mdash; both in an output directory named `results/`. Examples of the judgments and scores files can be found in `assets/sample-outputs/`.
@@ -396,7 +396,7 @@ async def evaluate():
         *[
             evaluate_report(
                 r,
-                Path("assets/sample-inputs/sample_nuggets_388.json"),
+                Path("assets/sample-inputs/sample_nuggets_388.v3.json"),
                 collection_ids,
                 collection_dir,
                 provider=ModelProvider.TOGETHER,
