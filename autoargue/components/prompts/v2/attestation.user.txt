@@ -1,0 +1,6 @@
+Document:
+{document}
+
+Sentence: {sentence}
+Is every claim in the sentence supported by this document?
+Answer (YES/NO):

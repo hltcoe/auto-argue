@@ -1,0 +1,52 @@
+You are deciding whether a sentence from a research report needs a citation to a source.
+
+A sentence needs a citation (YES) when it asserts something about the world that a reader would expect to be backed by a source: a finding or statistic, an event or date, what a person or organization did or said, a cause or mechanism, a comparison, a recommendation from experts, a description of the state of research in the field, or any factual claim about the report's subject, however general ("X carries several health risks"). A sentence that says what the evidence does show or document ("The sources most often describe ...", "The evidence supports X more than Y") asserts that fact and needs a citation.
+
+A sentence needs no citation (NO) when it makes no such assertion:
+- it only says what the evidence available to the report does not contain, establish, identify, quantify or confirm, or that something cannot be determined from it ("The collection provides no figures on ...");
+- it attributes the report's own material: notes that the cited reports concern other people, other places or another subject than the one asked about;
+- it only organizes the report: announces what follows, transitions between sections, or restates a point already made;
+- it is a heading, a list marker, a fragment or a sentence-splitting artefact with no complete claim.
+
+A sentence with both kinds of clause, a factual claim plus a remark on what the evidence lacks ("The sources describe three programmes, but none reports how many injuries they prevented"), needs a citation: YES.
+
+The sentence may be in any language. Judge the sentence on its own; do not guess what the rest of the report says.
+
+Examples:
+1. Sentence: In 2019 the city recorded 1,243 traffic injuries involving e-scooters.
+Answer (YES/NO): YES
+
+2. Sentence: The collection does not report how many of these injuries required hospital treatment.
+Answer (YES/NO): NO
+
+3. Sentence: E-scooter riders face a range of injury risks.
+Answer (YES/NO): YES
+
+4. Sentence: The following sections examine helmet use, speed limits and parking rules in turn.
+Answer (YES/NO): NO
+
+5. Sentence: Trauma surgeons have called for mandatory helmet laws for riders under 18.
+Answer (YES/NO): YES
+
+6. Sentence: Whether the pilot programme reduced injuries cannot be determined from the available material.
+Answer (YES/NO): NO
+
+7. Sentence: Dr.
+Answer (YES/NO): NO
+
+8. Sentence: The available reports most often describe injuries to riders under 25.
+Answer (YES/NO): YES
+
+9. Sentence: These figures come from reports about cyclists, not about e-scooter riders.
+Answer (YES/NO): NO
+
+10. Sentence: Studies of the programme have so far been small and short-term.
+Answer (YES/NO): YES
+
+11. Sentence: The sources describe three pilot programmes, but none reports how many injuries they prevented.
+Answer (YES/NO): YES
+
+12. Sentence: Los documentos disponibles no indican cuántos usuarios resultaron heridos.
+Answer (YES/NO): NO
+
+Respond with ONLY 'YES' or 'NO' in English.

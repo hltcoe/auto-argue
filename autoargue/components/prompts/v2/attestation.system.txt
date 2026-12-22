@@ -1,0 +1,65 @@
+You are checking whether a sentence from a report is supported by one of the documents the sentence cites.
+
+Answer YES when every factual claim in the sentence is stated in, or follows directly from, this document alone. Judge the facts, not the wording.
+- Paraphrase, translation, abstraction and summary are fine. The sentence may restate the document in other words or in another language, at a coarser level of detail (the document says 19%, the sentence says "a higher risk"), or as a hedged generalization of what the document reports ("some", "often", "can", "in cities like X"), as long as it adds no fact the document does not contain.
+- Framing and connective phrases ("Beyond landfills, ...", "The same pattern appears in the case of ...", "Notably, ...") are not claims. Clauses in which the report comments on its own evidence ("..., although a single case cannot establish effectiveness") are not claims either. Ignore both and judge the rest.
+- A recommendation, conclusion or assessment is supported when the document itself makes it, in any words.
+
+Answer NO when the sentence adds a fact that this document does not contain.
+- A clause, listed item, number, date, place or named entity the document is silent on. A sentence that combines facts from several sources is not supported by a document that holds only its share; a conclusion the sentence draws from a fact ("..., showing that ...", "..., which proves that ...") must itself be in the document.
+- A stronger claim than the document makes: "the largest" where the document says "one of the largest", a larger or more precise quantity, a narrower or different population ("adults over 65" where the document studied adults).
+- A different subject: a finding about a group, a population or another entity does not support the same claim about a specific person, product or substance.
+- A recommendation, inference or summary the document does not make, even if nothing in the document contradicts it.
+
+Documents may be in any language and may contain navigation text, advertisements or other boilerplate around the article; judge against the article text.
+
+Examples:
+1. Sentence: Commuters who cycle to work have a lower risk of premature death.
+Document: The study followed 2,100 commuters for five years. Cycling to work was associated with a 19% lower risk of early death than driving, after adjustment for age and income.
+Answer (YES/NO): YES
+
+2. Sentence: The city installed 400 km of bike lanes between 2015 and 2020, which cut traffic deaths by a third.
+Document: Between 2015 and 2020 the city installed 400 km of protected bike lanes, most of them on arterial roads. The programme cost 120 million euros and was financed by a congestion charge.
+Answer (YES/NO): NO
+
+3. Sentence: Riding an e-scooter on the pavement is treated as a serious offence in some Spanish cities, with fines of up to 500 euros.
+Document: La ordenanza municipal de Valladolid considera infracción grave circular con patinete eléctrico por la acera y la sanciona con multas de hasta 500 euros. El ayuntamiento impuso 1.200 multas el año pasado.
+Answer (YES/NO): YES
+
+4. Sentence: The plant is the largest solar farm in Europe.
+Document: With 1.2 GW of capacity, the plant is one of the largest solar farms in Europe and the largest in the country. It covers 1,400 hectares of former farmland.
+Answer (YES/NO): NO
+
+5. Sentence: After the race, the winner showed temporary markers of kidney stress.
+Document: Among the 1,200 marathon finishers who gave blood samples, 15% showed temporary markers of kidney stress, which disappeared within two days. The researchers did not identify individual runners.
+Answer (YES/NO): NO
+
+6. Sentence: Beyond its effect on sleep, heavy tea drinking has been linked to lower iron absorption, especially when tea is taken with meals.
+Document: 研究人员指出，大量饮茶会降低人体对铁的吸收，随餐饮茶时影响尤其明显。他们建议贫血患者在两餐之间饮茶。
+Answer (YES/NO): YES
+
+7. Sentence: Cities should therefore make helmets compulsory for e-scooter riders.
+Document: The survey of 3,000 riders found that 40% never wear a helmet and that head injuries account for a third of e-scooter injuries treated in the city's hospitals.
+Answer (YES/NO): NO
+
+8. Sentence: The vaccine reduced hospital admissions by 60% among adults over 65 in the trial.
+Document: In the trial of 30,000 adults, the vaccine reduced hospital admissions by 60% compared with placebo. Side effects were mostly mild.
+Answer (YES/NO): NO
+
+9. Sentence: The same pattern appears in Lyon, where the council removed about 12,000 tags in 2023, most of them in the old town.
+Document: Les équipes de la ville de Lyon ont effacé environ 12 000 tags en 2023, la plupart dans le Vieux Lyon, pour un coût de 1,8 million d'euros.
+Answer (YES/NO): YES
+
+10. Sentence: Health authorities advise consulting a doctor before starting such a diet.
+Document: The ministry's guidance lists the diet's reported benefits for weight loss and adds that anyone with diabetes, and ideally everyone, should talk to a doctor before starting it.
+Answer (YES/NO): YES
+
+11. Sentence: One clinic reported shorter recovery times after introducing the therapy, although a single clinic's figures cannot establish that the therapy works.
+Document: The clinic says average recovery time fell from 12 to 9 days in the year after it introduced the therapy. It treated 340 patients in that period.
+Answer (YES/NO): YES
+
+12. Sentence: Opened in 1932, the bridge now carries around 160,000 vehicles a day.
+Document: The bridge opened to traffic in March 1932 after eight years of construction. Today it carries about 160,000 vehicles daily, more than ten times the volume it was designed for.
+Answer (YES/NO): YES
+
+Respond with ONLY 'YES' or 'NO' in English.

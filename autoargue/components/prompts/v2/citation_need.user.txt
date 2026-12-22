@@ -1,0 +1,3 @@
+Sentence: {sentence}
+Does this sentence need a citation?
+Answer (YES/NO):

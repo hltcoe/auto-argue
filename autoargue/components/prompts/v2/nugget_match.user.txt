@@ -1,0 +1,10 @@
+Report request
+Title: {title}
+Problem statement: {problem_statement}
+Background: {background}
+
+Sentence: {sentence}
+Question: {nugget_question}
+Answer: {nugget_answer}
+Does the sentence state this answer to the question?
+Answer (YES/NO):

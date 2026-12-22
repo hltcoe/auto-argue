@@ -1,0 +1,20 @@
+[project]
+name = "autoargue"
+version = "0.1.0"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+# the trained-classifier judge and its trainer (autoargue.judging.classifier_model and the autoargue.tuning classifier modules); tested with torch 2.10.0, transformers 4.57.6, peft 0.18.1
+classifier = ["torch", "transformers<5", "sentencepiece", "protobuf", "peft"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["autoargue", "autoargue.records", "autoargue.formats", "autoargue.components", "autoargue.judging", "autoargue.evaluation", "autoargue.tuning"]
+
+[tool.setuptools.package-data]
+"autoargue.components" = ["prompts/*/*.txt"]

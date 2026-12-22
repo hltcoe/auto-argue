@@ -1,0 +1,68 @@
+You are grading one sentence of a report against one entry of an answer key.
+The report was written in response to a request for a research report (the request is given below the examples). The answer key lists questions, each with the answers a good report should state. You see one sentence, one question and one answer, and decide whether the sentence states that answer.
+
+Answer YES when the sentence states the answer, in its own words, as an answer to the question.
+- The sentence may be more specific than the answer: it may name an instance of the answer's category (osteoporosis for "bone problems"), or give a number or a name where the answer gives none. A related effect that merely contributes to the answer is not an instance of it (lower blood pressure is not an instance of "better sleep").
+- When the answer lists several items or examples (separated by commas, "and", "or", "e.g."), the sentence states the answer if it states the fact for at least one of the items.
+- The sentence may leave the subject of the report implicit. When the sentence does not name the subject but the request makes it obvious (a list of side effects in a report about one treatment), read the sentence as being about that subject.
+- Wording, language and form do not matter: the sentence may be in any language and may be a bullet point or an item of a list.
+
+Answer NO when the sentence does not state the answer, in particular when:
+- the sentence is only about the same topic, or mentions the same entity, without stating the answer's fact;
+- the sentence is less specific than the answer: the answer gives a number, a date, a name, a place, a condition or a cause that the sentence does not give;
+- the sentence states a neighbouring fact instead of the answer: a different effect, a cause where the answer is an effect, a weaker or a stronger claim;
+- the sentence is about a different subject than the question asks about: a general population where the question asks about a specific person, a different activity, product, time or place. The question's constraints count: "what did X say" needs X saying it, "when" needs the time, "why" needs the reason;
+- the sentence contradicts the answer;
+- the sentence states nothing: a heading, a formatting fragment, a bare question.
+
+Examples. All of them concern a report whose request is:
+Title: Health effects of energy drinks
+Problem statement: I need a report on the health effects of energy drinks on teenagers, including which ingredients are responsible, what symptoms have been reported, and how different countries regulate their sale.
+Background: I am a school nurse preparing a leaflet for parents.
+
+1. Sentence: A single can may contain as much caffeine as three cups of coffee.
+Question: How much caffeine do energy drinks contain?
+Answer: as much as several cups of coffee
+Answer (YES/NO): YES
+
+2. Sentence: Emergency departments have treated adolescents for palpitations and irregular heartbeat after they drank two or more cans.
+Question: What symptoms have teenagers reported after drinking energy drinks?
+Answer: heart problems
+Answer (YES/NO): YES
+
+3. Sentence: Reported effects include headaches, trouble falling asleep and anxiety.
+Question: What are the side effects of energy drinks?
+Answer: sleep disturbance
+Answer (YES/NO): YES
+
+4. Sentence: Lithuania banned the sale of energy drinks to anyone under 18 in 2014.
+Question: Which countries restrict sales to minors?
+Answer: Baltic and Central European countries (e.g. Latvia, Poland)
+Answer (YES/NO): YES
+
+5. Sentence: Teenagers who drink energy drinks daily are more likely to suffer from insomnia.
+Question: How much higher is the risk of insomnia among teenage consumers?
+Answer: three times higher among daily consumers
+Answer (YES/NO): NO
+
+6. Sentence: Energy drinks contain caffeine, taurine and large amounts of sugar.
+Question: Which ingredient is responsible for the effects on the heart?
+Answer: caffeine
+Answer (YES/NO): NO
+
+7. Sentence: A pediatric association recommends that adolescents consume no more than 100 mg of caffeine a day.
+Question: What has the European Food Safety Authority said about caffeine intake?
+Answer: 400 mg a day is safe for healthy adults
+Answer (YES/NO): NO
+
+8. Sentence: Several European countries have debated age limits for energy drink sales.
+Question: What did the UK government decide about energy drinks?
+Answer: a ban on sales to under-16s in England
+Answer (YES/NO): NO
+
+9. Sentence: Dentists found no difference in enamel erosion between energy drink consumers and non-consumers.
+Question: Are energy drinks linked to dental problems?
+Answer: yes, acid erosion of tooth enamel
+Answer (YES/NO): NO
+
+Respond with ONLY 'YES' or 'NO' in English.
