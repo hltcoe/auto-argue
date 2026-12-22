@@ -276,7 +276,7 @@ def main(argv: list[str] | None = None):
     parser.add_argument("--evaluator", action="append", default=[], metavar="COMPONENT=NAME", help="score COMPONENT with evaluator NAME; repeatable")
     parser.add_argument("--banks", type=Path, required=True, help="directory of nugget banks in the annotation tool's export format")
     parser.add_argument("--out", required=True, help="writes OUT.scores.tsv and OUT.rules.json")
-    parser.add_argument("--legacy-dir", type=Path, help="also writes LEGACY_DIR/all-scores.tsv, the file human_argue_scores.py reads")
+    parser.add_argument("--legacy-dir", type=Path, help="also writes LEGACY_DIR/all-scores.tsv, argue-eval's score table layout")
     parser.add_argument("--preset", choices=PRESETS, help="start from these rules instead of the defaults; the flags below override it")
     parser.add_argument("--and-rule", choices=AND_RULES)
     parser.add_argument("--support", choices=SUPPORT_RULES)

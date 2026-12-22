@@ -5,6 +5,8 @@ import numpy as np
 import pytest
 
 torch = pytest.importorskip("torch", reason="needs the classifier environment (torch, transformers, peft)")
+pytest.importorskip("transformers", reason="needs the classifier environment (torch, transformers, peft)")
+pytest.importorskip("peft", reason="needs the classifier environment (torch, transformers, peft)")
 from transformers import AutoTokenizer, HfArgumentParser, T5Config, T5ForConditionalGeneration, TrainingArguments  # noqa: E402
 
 from autoargue.components import nugget_match  # noqa: E402

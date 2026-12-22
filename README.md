@@ -32,10 +32,10 @@ Inputs: report-generation run files (one JSON report per line), nugget banks in 
 2. Judge:
    ```
    python -m autoargue.judging.judge RUN... --banks BANKS/ --documents docs.sqlite --requests requests.jsonl \
-     --eligibility reference_filter --backend http --model MODEL --base-url http://HOST:PORT/v1 \
+     --eligibility all_answers --backend http --model MODEL --base-url http://HOST:PORT/v1 \
      --extra-body '{"chat_template_kwargs":{"enable_thinking":false}}' --cache cache.sqlite --out run
    ```
-   writes `run.labels.jsonl`; `--legacy-dir DIR` also writes argue-eval's `<run_id>.judgments.jsonl`. `--eligibility all_answers` checks every nugget answer for every sentence, cited or not, instead of only answers whose reference documents the sentence cites (none for an uncited sentence).
+   writes `run.labels.jsonl`; `--legacy-dir DIR` also writes argue-eval's `<run_id>.judgments.jsonl`. `--eligibility all_answers` checks every nugget answer for every sentence, cited or not, and is what `score` needs; `reference_filter` checks only answers whose reference documents the sentence cites (none for an uncited sentence), which only `legacy_score` accepts.
 3. Score under the final RAGTIME 2026 rules (the human and automatic score releases):
    ```
    python -m autoargue.evaluation.score --labels run.labels.jsonl --runs RUN... --banks BANKS/ --topics topics.txt --out DIR
